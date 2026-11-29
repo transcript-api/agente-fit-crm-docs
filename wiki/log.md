@@ -127,3 +127,4 @@ Se crearon 23 páginas:
 
 - 2026-11-08: recepción v2 de Hermes (manual recepcion.json, humanize, salud que vende y pasa, precio solo si lo piden, promos como pregunta). Ver [[49-hermes-recepcion-v2-2026-11-08]]. Pendientes Q47 (audios) y Q48 (nota para vendedor).
 - 2026-11-29: el «sí» con un intento de sumar (bak177), el total controlado contra lo que eligió el cliente (bak178), la salud con la lista del dueño (bak179) y la Isolate sin gluten (bak180), más la lista de productos con datos que faltan. Ver [[58-maxi-si-total-salud-y-datos-que-faltan-2026-11-29]].
+- 2026-11-29: Maxi nunca habla en contra de un producto, el Testo con lo que hace (frase del dueño en código), la salud solo con embarazo y enfermedad seria, y seguimientos que siempre nombran el producto (bak182). Ver [[59-maxi-nunca-en-contra-y-el-testo-2026-11-29]].
