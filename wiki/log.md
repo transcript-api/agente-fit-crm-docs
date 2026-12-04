@@ -130,3 +130,5 @@ Se crearon 23 páginas:
 - 2026-11-29: Maxi nunca habla en contra de un producto, el Testo con lo que hace (frase del dueño en código), la salud solo con embarazo y enfermedad seria, y seguimientos que siempre nombran el producto (bak182). Ver [[59-maxi-nunca-en-contra-y-el-testo-2026-11-29]].
 - 2026-11-29: lo que enseñan las guías de Anthropic sobre los errores del agente, la guía para clonar el sistema a otro negocio (motor común y paquete por negocio) y los arreglos de la noche (bak187 y bak188). Ver [[60-estudio-anthropic-y-guia-para-clonar-2026-11-29]].
 - 2026-11-30: ingeniería inversa del agente de venta (282 errores por etapa y causa, 10 decisiones para reconstruirlo, orden para migrar sin romper) y la skill para operarlo sin memoria. Ver [[61-ingenieria-inversa-y-base-para-escalar-2026-11-30]].
+
+- 2026-12-04: Maxi con memoria, base de datos y aprendizaje. Registrador a Supabase cada 10 minutos sin datos personales, historial cargado desde el 07/11, agente que aprende cada noche con aprobación del dueño, ficha y aprendizajes aprobados en el contexto (bak219 a bak222). Ver [[62-maxi-base-de-datos-y-aprendizaje-2026-12-04]].
